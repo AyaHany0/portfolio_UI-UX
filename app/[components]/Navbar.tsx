@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
 
 const links = ["About", "Work", "Skills", "Contact"];
 
@@ -12,12 +13,20 @@ export default function Navbar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 border-b border-[#C4623A]/10 bg-[#FAF7F2]/80 backdrop-blur-xl shadow-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10 lg:px-16">
-        {/* Logo */}
-        <Link href="/">
-          <span className="font-serif text-2xl font-bold tracking-wide text-[#C4623A] transition hover:opacity-80">
-            Samia Hany
-          </span>
-        </Link>
+        <div className="flex items-center gap-2">
+          <Image
+            src="/icon.png"
+            alt="Logo"
+            width={32}
+            height={32}
+            className="rounded-full hover:scale-105 transition-transform duration-300"
+          />
+          <Link href="/">
+            <span className="font-serif text-2xl font-bold tracking-wide text-[#C4623A] transition hover:opacity-80">
+              Samia Hany
+            </span>
+          </Link>
+        </div>
 
         {/* Desktop Links */}
         <ul className="hidden items-center gap-8 md:flex">

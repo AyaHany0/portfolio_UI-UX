@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -88,9 +89,13 @@ export default function Hero() {
             <div className="absolute inset-4 rounded-[1.8rem] border border-white/20 bg-white/5 backdrop-blur-sm" />
 
             {/* Initials */}
-            <span className="relative font-serif text-7xl font-black tracking-tighter text-white/25 sm:text-9xl">
-              SH
-            </span>
+            <Image
+              src="/lightlogo.png"
+              alt="Logo"
+              width={180}
+              height={180}
+              className="relative z-40 rounded-full transition-transform duration-300 hover:scale-105"
+            />
           </div>
 
           {/* Floating Card */}

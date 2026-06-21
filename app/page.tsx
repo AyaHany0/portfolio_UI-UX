@@ -4,7 +4,7 @@ import Footer from "./[components]/Footer";
 import Hero from "./[components]/Hero";
 import Navbar from "./[components]/Navbar";
 import Skills from "./[components]/Skills";
-import Work from "./[components]/Work";
+import Work from "./Work";
 
 export default function Home() {
   return (

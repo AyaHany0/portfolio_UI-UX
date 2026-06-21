@@ -18,13 +18,6 @@ export const metadata: Metadata = {
   title: "Samia Hany — UI/UX Designer",
   description:
     "Portfolio of Samia Hany, a UI/UX designer crafting bold, human-centered digital experiences.",
-  openGraph: {
-    images: [{ url: "https://bolt.new/static/og_default.png" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    images: [{ url: "https://bolt.new/static/og_default.png" }],
-  },
 };
 
 export default function RootLayout({
